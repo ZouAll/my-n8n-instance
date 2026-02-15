@@ -1,0 +1,15 @@
+{
+  "name": "n8n-codespace",
+  "image": "n8nio/n8n:latest",
+  "customizations": {
+    "codespaces": {
+      "openPorts": [
+        {
+          "port": 5678,
+          "label": "n8n",
+          "onAutoForward": "openBrowser"
+        }
+      ]
+    }
+  }
+}
